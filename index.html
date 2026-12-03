@@ -575,6 +575,174 @@
       margin: 0.35rem auto !important;
       display: block !important;
     }
+    .cp-sources-wrap {
+      max-width: 1200px;
+      margin: 1.25rem auto 2rem auto;
+      padding: 0 1rem;
+      display: flex;
+      flex-direction: column;
+      gap: 1.15rem;
+    }
+    .cp-sources-hero {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.14), rgba(15, 23, 42, 0.92));
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      border-radius: 1rem;
+      padding: 1.35rem 1.5rem;
+    }
+    .cp-sources-hero h2 {
+      margin: 0 0 0.65rem 0;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #f8fafc;
+      display: flex;
+      align-items: center;
+      gap: 0.55rem;
+    }
+    .cp-sources-hero p {
+      margin: 0 0 0.65rem 0;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: #cbd5e1;
+    }
+    .cp-sources-hero p:last-child {
+      margin-bottom: 0;
+    }
+    .cp-sources-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.1rem;
+    }
+    .cp-source-card {
+      background-color: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      border-radius: 1rem;
+      padding: 1.25rem 1.35rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.75rem;
+    }
+    .cp-source-card-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      padding-bottom: 0.6rem;
+    }
+    .cp-source-card-header h3 {
+      margin: 0;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: #34d399;
+    }
+    .cp-source-badge {
+      font-size: 0.72rem;
+      font-weight: 600;
+      padding: 0.18rem 0.55rem;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.15);
+      color: #6ee7b7;
+      border: 1px solid rgba(52, 211, 153, 0.3);
+    }
+    .cp-source-desc {
+      margin: 0;
+      font-size: 0.84rem;
+      color: #94a3b8;
+      line-height: 1.45;
+    }
+    .cp-source-list {
+      margin: 0;
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.62rem;
+    }
+    .cp-source-list li {
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: #e2e8f0;
+    }
+    .cp-source-list li em {
+      color: #93c5fd;
+      font-style: italic;
+    }
+    .cp-update-card {
+      background-color: rgba(30, 41, 59, 0.75);
+      border: 1px solid rgba(251, 191, 36, 0.35);
+      border-left: 4px solid #f59e0b;
+      border-radius: 0.95rem;
+      padding: 1.2rem 1.4rem;
+    }
+    .cp-update-card h3 {
+      margin: 0 0 0.75rem 0;
+      font-size: 1rem;
+      font-weight: 700;
+      color: #fbbf24;
+    }
+    .cp-update-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 0.85rem;
+    }
+    .cp-meta-pill {
+      font-size: 0.78rem;
+      padding: 0.28rem 0.7rem;
+      border-radius: 0.5rem;
+      background: rgba(15, 23, 42, 0.75);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      color: #e2e8f0;
+    }
+    .cp-meta-pill strong {
+      color: #34d399;
+    }
+    .cp-update-list {
+      margin: 0;
+      padding-left: 1.15rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.45rem;
+    }
+    .cp-update-list li {
+      font-size: 0.84rem;
+      line-height: 1.5;
+      color: #cbd5e1;
+    }
+    .cp-update-list li strong {
+      color: #f8fafc;
+    }
+    body.theme-light .cp-sources-hero {
+      background: linear-gradient(135deg, #ecfdf5, #f8fafc);
+      border-color: #10b981;
+    }
+    body.theme-light .cp-sources-hero h2 { color: #0f172a; }
+    body.theme-light .cp-sources-hero p { color: #334155; }
+    body.theme-light .cp-source-card {
+      background-color: #ffffff;
+      border-color: #cbd5e1;
+    }
+    body.theme-light .cp-source-card-header h3 { color: #059669; }
+    body.theme-light .cp-source-badge {
+      background: #d1fae5;
+      color: #065f46;
+      border-color: #10b981;
+    }
+    body.theme-light .cp-source-desc { color: #475569; }
+    body.theme-light .cp-source-list li { color: #1e293b; }
+    body.theme-light .cp-source-list li em { color: #0369a1; }
+    body.theme-light .cp-update-card {
+      background-color: #fffbeb;
+      border-color: #f59e0b;
+    }
+    body.theme-light .cp-update-card h3 { color: #b45309; }
+    body.theme-light .cp-meta-pill {
+      background: #ffffff;
+      border-color: #cbd5e1;
+      color: #1e293b;
+    }
+    body.theme-light .cp-meta-pill strong { color: #059669; }
+    body.theme-light .cp-update-list li { color: #334155; }
+    body.theme-light .cp-update-list li strong { color: #0f172a; }
   </style>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2307110d'/%3E%3Cpath d='M16 27.5C16 27.5 5 20.6 5 12.2C5 8.5 7.9 5.8 11.4 5.8C13.6 5.8 15.3 6.9 16 8.5C16.7 6.9 18.4 5.8 20.6 5.8C24.1 5.8 27 8.5 27 12.2C27 20.6 16 27.5 16 27.5Z' fill='%23f43f5e' fill-opacity='0.22' stroke='%23fb7185' stroke-width='1.8'/%3E%3Cpath d='M3.5 16.5H8.5L10.2 14.2L11.8 16.5H13.4L14.6 19.2L16.3 9.5L18.1 21.2L19.6 16.5H21.5C22.3 14.5 23.8 14.5 24.6 16.5H28.5' fill='none' stroke='%2334d399' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 </head>
@@ -611,6 +779,7 @@
         <button data-tab="hypertrophy" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition whitespace-nowrap" data-i18n="nav_hypertrophy">Hipertrofias &amp; Válvulas</button>
         <button data-tab="learn" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition whitespace-nowrap" data-i18n="nav_learn">Bloques</button>
         <button data-tab="calc" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition whitespace-nowrap" data-i18n="nav_calc">Calculadoras</button>
+        <button data-tab="sources" class="tab-btn px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium text-slate-300 hover:bg-slate-800 transition whitespace-nowrap" data-i18n="nav_sources">Fuentes</button>
       </nav>
 
       <!-- Global Controls -->
@@ -1420,7 +1589,90 @@ ni la recomendación de un profesional de la salud.</div>
       </div>
     </div>
   </div>
-
+  <section id="tabSources" class="cp-sources-wrap hidden" style="display: none;">
+    <div class="cp-sources-hero">
+      <h2>📚 Fuentes y metodología</h2>
+      <p>
+        <strong>CardioPulse Lab</strong> se basa en guías clínicas internacionales, declaraciones científicas sobre electrocardiografía y literatura especializada. Las guías de la <em>European Society of Cardiology</em>, <em>American Heart Association</em>, <em>American College of Cardiology</em> y <em>Heart Rhythm Society</em> se utilizan como referencias para los módulos de síndrome coronario agudo, fibrilación auricular, insuficiencia cardíaca, cardiomiopatías, valvulopatías e hipertensión.
+      </p>
+      <p>
+        Para la interpretación electrocardiográfica se emplean las recomendaciones de estandarización e interpretación del ECG de AHA/ACCF/HRS, junto con textos de referencia como <em>Goldberger’s Clinical Electrocardiography</em> y <em>Marriott’s Practical Electrocardiography</em>.
+      </p>
+      <p>
+        Los trazados, patrones y calculadoras incluidos tienen fines educativos. No sustituyen un ECG real, el juicio clínico, el diagnóstico médico ni la atención de urgencias.
+      </p>
+    </div>
+    <div class="cp-sources-grid">
+      <article class="cp-source-card">
+        <div class="cp-source-card-header">
+          <h3>1. Guías clínicas</h3>
+          <span class="cp-source-badge">7 fuentes</span>
+        </div>
+        <p class="cp-source-desc">
+          Estas son las fuentes principales para los módulos clínicos y las calculadoras.
+        </p>
+        <ul class="cp-source-list">
+          <li>Byrne RA, Rossello X, Coughlan JJ, et al. 2023 ESC Guidelines for the management of acute coronary syndromes. <em>European Heart Journal</em>. 2023;44(38):3720–3826.</li>
+          <li>Joglar JA, Chung MK, Armbruster AL, et al. 2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation. <em>Circulation</em>. 2024;149(1):e1–e156.</li>
+          <li>Virani SS, Newby LK, Arnold SV, et al. 2023 AHA/ACC/ACCP/ASPC/NLA/PCNA Guideline for the Management of Patients With Chronic Coronary Disease. <em>Circulation</em>. 2023;148(9):e9–e128.</li>
+          <li>Mancia G, Kreutz R, Brunström M, et al. 2024 ESC Guidelines for the management of elevated blood pressure and hypertension. <em>European Heart Journal</em>. 2024;45(38):3912–4018.</li>
+          <li>McDonagh TA, Metra M, Adamo M, et al. 2023 Focused Update of the 2021 ESC Guidelines for the diagnosis and treatment of acute and chronic heart failure. <em>European Heart Journal</em>. 2023;44(37):3627–3639.</li>
+          <li>Arbelo E, Protonotarios A, Gimeno JR, et al. 2023 ESC Guidelines for the management of cardiomyopathies. <em>European Heart Journal</em>. 2023;44(37):3503–3626.</li>
+          <li>Vahanian A, Beyersdorf F, Praz F, et al. 2025 ESC/EACTS Guidelines for the management of valvular heart disease. <em>European Heart Journal</em>. 2025;46(44):4635–4736.</li>
+        </ul>
+      </article>
+      <article class="cp-source-card">
+        <div class="cp-source-card-header">
+          <h3>2. Referencias de ECG</h3>
+          <span class="cp-source-badge">5 fuentes</span>
+        </div>
+        <p class="cp-source-desc">
+          Estas son ideales para la base electrocardiográfica de CardioPulse: derivaciones, medición, ritmo, conducción, ST-T, QT e hipertrofia.
+        </p>
+        <ul class="cp-source-list">
+          <li>Kligfield P, Gettes LS, Bailey JJ, et al. Recommendations for the Standardization and Interpretation of the Electrocardiogram. Part I: The Electrocardiogram and Its Technology. <em>Circulation</em>. 2007;115(10):1306–1326.</li>
+          <li>Surawicz B, Childers R, Deal BJ, Gettes LS. AHA/ACCF/HRS Recommendations for the Standardization and Interpretation of the Electrocardiogram. Part III: Intraventricular Conduction Disturbances. <em>Circulation</em>. 2009;119(10):e235–e240.</li>
+          <li>Rautaharju PM, Surawicz B, Gettes LS. AHA/ACCF/HRS Recommendations for the Standardization and Interpretation of the Electrocardiogram. Part IV: The ST Segment, T and U Waves, and the QT Interval. <em>Circulation</em>. 2009;119(10):e241–e250.</li>
+          <li>Goldberger AL, Goldberger ZD, Shvilkin A. <em>Goldberger’s Clinical Electrocardiography: A Simplified Approach</em>. 10.ª ed. Elsevier; 2023.</li>
+          <li>Marriott HJL, Conover MB. <em>Marriott’s Practical Electrocardiography</em>. 13.ª ed. Wolters Kluwer; 2021.</li>
+        </ul>
+      </article>
+      <article class="cp-source-card">
+        <div class="cp-source-card-header">
+          <h3>3. Artículos originales y patrones específicos</h3>
+          <span class="cp-source-badge">9 fuentes</span>
+        </div>
+        <p class="cp-source-desc">
+          Esta sección es muy importante para los patrones de alto riesgo y las calculadoras, porque permite justificar cada criterio con su fuente original.
+        </p>
+        <ul class="cp-source-list">
+          <li>de Zwaan C, Bär FWHM, Wellens HJJ. Characteristic electrocardiographic pattern indicating a critical stenosis high in left anterior descending coronary artery in patients admitted because of impending myocardial infarction. <em>American Heart Journal</em>. 1982;103(4 Pt 2):730–736.</li>
+          <li>de Winter RJ, Verouden NJW, Wellens HJJ, Wilde AAM. A new ECG sign of proximal LAD occlusion. <em>New England Journal of Medicine</em>. 2008;359(19):2071–2073.</li>
+          <li>Sokolow M, Lyon TP. The ventricular complex in left ventricular hypertrophy as obtained by unipolar precordial and limb leads. <em>American Heart Journal</em>. 1949;37(2):161–186.</li>
+          <li>Casale PN, Devereux RB, Kligfield P, et al. Electrocardiographic detection of left ventricular hypertrophy: development and prospective validation of improved criteria. <em>Journal of the American College of Cardiology</em>. 1985;6(4):858–867.</li>
+          <li>Peguero JG, Lo Presti S, Perez J, et al. Electrocardiographic criteria for the diagnosis of left ventricular hypertrophy. <em>Journal of the American College of Cardiology</em>. 2017;69(13):1694–1703.</li>
+          <li>Backus BE, Six AJ, Kelder JC, et al. A prospective validation of the HEART score for patients with chest pain at the emergency department. <em>International Journal of Cardiology</em>. 2013;168(3):2153–2158.</li>
+          <li>Lip GYH, Nieuwlaat R, Pisters R, et al. Refining clinical risk stratification for predicting stroke and thromboembolism in atrial fibrillation using a novel risk factor-based approach: the Euro Heart Survey on atrial fibrillation. <em>Chest</em>. 2010;137(2):263–272.</li>
+          <li>Beyond ST Elevation: Recognizing Wellens Syndrome and the de Winter Pattern as High-Risk LAD Ischemia.</li>
+          <li>“Wellens” and “de Winter” electrocardiographic patterns as equivalents of ST-segment elevation myocardial infarction. <em>Archivos de Cardiología de México</em>.</li>
+        </ul>
+      </article>
+    </div>
+    <div class="cp-update-card">
+      <h3>4. Actualización, revisión y límites</h3>
+      <div class="cp-update-meta">
+        <span class="cp-meta-pill"><strong>Última actualización general:</strong> diciembre de 2026</span>
+        <span class="cp-meta-pill"><strong>Revisión clínica:</strong> pendiente de incorporar / en proceso</span>
+        <span class="cp-meta-pill"><strong>Responsable del proyecto:</strong> David M’cormick Carrillo</span>
+      </div>
+      <ul class="cp-update-list">
+        <li><strong>Naturaleza del contenido:</strong> CardioPulse Lab es una herramienta educativa interactiva para el aprendizaje de electrocardiografía, electrofisiología y patrones cardiovasculares.</li>
+        <li><strong>Límites de los trazados:</strong> los ECG generados por el simulador son representaciones didácticas y pueden no reproducir toda la variabilidad, los artefactos o los matices de un ECG real.</li>
+        <li><strong>Uso clínico:</strong> CardioPulse Lab no reemplaza el juicio clínico, el diagnóstico médico, la atención de urgencias ni la recomendación de un profesional de la salud.</li>
+        <li><strong>Calculadoras:</strong> las escalas y fórmulas incluidas —QTc, eje eléctrico, criterios de HVI, CHA₂DS₂-VA/VASc y HEART Score— deben interpretarse junto con el contexto clínico completo y no como decisiones diagnósticas aisladas.</li>
+      </ul>
+    </div>
+  </section>
   <script>
     // ==================== 1. FULL i18n DICTIONARY ====================
     const I18N = {
@@ -3122,6 +3374,43 @@ ni la recomendación de un profesional de la salud.</div>
       syncAccountHeaderUI();
       requestAnimationFrame(animationLoop);
     });
+    (function initSourcesTab() {
+      const sourcesSection = document.getElementById('tabSources');
+      const sourcesBtn = document.querySelector('.tab-btn[data-tab="sources"]');
+      const allTabButtons = document.querySelectorAll('.tab-btn[data-tab]');
+      if (!sourcesSection || !sourcesBtn || !allTabButtons.length) return;
+      function hideSourcesTab() {
+        sourcesSection.classList.add('hidden');
+        sourcesSection.style.display = 'none';
+        sourcesBtn.classList.remove('active', 'bg-emerald-600', 'text-white');
+      }
+      function showSourcesTab() {
+        document.querySelectorAll('main > section, main > div[id^="tab"], [data-tab-panel]').forEach((panel) => {
+          if (panel !== sourcesSection) {
+            panel.classList.add('hidden');
+            panel.style.display = 'none';
+          }
+        });
+        allTabButtons.forEach((btn) => {
+          btn.classList.remove('active', 'bg-emerald-600', 'text-white');
+        });
+        sourcesSection.classList.remove('hidden');
+        sourcesSection.style.display = 'flex';
+        sourcesBtn.classList.add('active', 'bg-emerald-600', 'text-white');
+      }
+      sourcesBtn.addEventListener('click', (e) => {
+        e.preventDefault();
+        e.stopImmediatePropagation();
+        showSourcesTab();
+      }, true);
+      allTabButtons.forEach((btn) => {
+        if (btn !== sourcesBtn) {
+          btn.addEventListener('click', () => {
+            hideSourcesTab();
+          });
+        }
+      });
+    })();
   </script>
 </body>
 </html>
